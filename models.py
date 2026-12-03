@@ -15,7 +15,7 @@ from openai import OpenAI, OpenAIError
 # A shell check and the Streamlit page both import this file, so both see .env.
 load_dotenv()
 
-MODEL = "gpt-6.1-sol"
+MODEL = "gpt-6.2-sol"
 MAX_OUTPUT_TOKENS = 65536
 
 
